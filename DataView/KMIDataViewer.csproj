@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>KMIDataViewer</AssemblyName>
+    <RootNamespace>KMIDataViewer</RootNamespace>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Optional: For actual Excel export functionality -->
+    <!-- Uncomment after installing via NuGet Package Manager -->
+    <!-- <PackageReference Include="EPPlus" Version="7.0.0" /> -->
+    
+    <!-- Optional: For charting capabilities (ScottPlot works better with .NET 8+) -->
+    <!-- <PackageReference Include="ScottPlot.WPF" Version="5.0.0" /> -->
+    <!-- OR -->
+    <!-- <PackageReference Include="OxyPlot.Wpf" Version="2.1.2" /> -->
+  </ItemGroup>
+
+</Project>
